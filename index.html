@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>b-wave · sito e prototipo</title>
+<style>
+@font-face{font-family:Jaldi;src:url(prototipo/assets/Jaldi-Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Jaldi;src:url(prototipo/assets/Jaldi-Bold.woff) format("woff");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:Jaldi,"Trebuchet MS",system-ui,sans-serif;background:#f2f1f6;color:#26262e}
+#main-1{max-width:1080px;margin:0 auto;padding:56px 32px 72px}
+#img-1{height:44px;width:auto;display:block}
+#p-1{margin:14px 0 0;font-size:22px;line-height:30px;color:#626378}
+#div-1{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.scelta{position:relative;display:flex;flex-direction:column;min-height:440px;padding:32px;border-radius:36px;text-decoration:none;overflow:hidden;transition:transform .25s cubic-bezier(.2,1,.3,1)}
+.scelta:hover{transform:translateY(-4px)}
+.scelta:focus-visible{outline:3px solid #004df9;outline-offset:3px}
+#link-sito{background:#0548a6;color:#fff}
+#link-prototipo{background:#fff;color:#26262e;box-shadow:0 4px 14px rgba(20,40,90,.05)}
+.titolo{margin:0;font-size:40px;line-height:40px;font-weight:700;letter-spacing:-.01em}
+.testo{margin:10px 0 0;max-width:30ch;font-size:18px;line-height:26px}
+#link-sito .testo{color:#e4e6f5}
+#link-prototipo .testo{color:#626378}
+.vai{margin-top:22px;align-self:flex-start;padding:13px 22px;border-radius:999px;background:#d1342a;color:#fff;font-size:17px;font-weight:700}
+.emi{position:absolute;right:-16px;bottom:-28px;width:230px;pointer-events:none}
+@media (max-width:760px){
+#main-1{padding:32px 20px 48px}
+#div-1{grid-template-columns:minmax(0,1fr)}
+.scelta{min-height:360px;padding:24px;border-radius:32px}
+.titolo{font-size:34px;line-height:36px}
+.emi{width:170px}
+}
+@media (prefers-reduced-motion:reduce){.scelta{transition:none}.scelta:hover{transform:none}}
+</style>
+</head>
+<body>
+<main id="main-1">
+<img id="img-1" src="prototipo/assets/wordmark-plum.svg" alt="b-wave">
+<p id="p-1">L'app per donare sangue senza sbatti.</p>
+<div id="div-1">
+<a id="link-sito" class="scelta" href="sito/">
+<h1 id="h1-1" class="titolo">Sito di download</h1>
+<p id="p-2" class="testo">Una pagina responsive: come si dona, chi è Emi, perché b-wave, FAQ.</p>
+<span id="span-1" class="vai">Apri il sito</span>
+<img id="img-2" class="emi" src="prototipo/assets/emi-wave.png" alt="">
+</a>
+<a id="link-prototipo" class="scelta" href="prototipo/">
+<h2 id="h2-1" class="titolo">Prototipo dell'app</h2>
+<p id="p-3" class="testo">L'app iOS navigabile: onboarding, home, dopo la donazione, sospensione, impara.</p>
+<span id="span-2" class="vai">Apri il prototipo</span>
+<img id="img-3" class="emi" src="prototipo/assets/emi-happy.png" alt="">
+</a>
+</div>
+</main>
+</body>
+</html>
