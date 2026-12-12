@@ -1,0 +1,11 @@
+/* Selettore lingua b-wave: capsula di vetro bianco come la barra del sito,
+   lingua attiva nel rosso dei bottoni. Posizione e misure stanno in i18n.js
+   e sono le stesse su ogni pagina. */
+#lang-switch-1{padding:3px;border-radius:999px;background:rgba(255,255,255,.86);border:1px solid rgba(255,255,255,.95);
+  box-shadow:0 4px 14px rgba(20,40,90,.12);color:#500442;font:700 15px/1 Jaldi,"Trebuchet MS",system-ui,sans-serif;letter-spacing:.03em}
+#lang-switch-1 button{border-radius:999px;transition:background-color .18s ease,color .18s ease}
+#lang-switch-1 button[aria-pressed="true"]{background:#d1342a;color:#fff}
+#lang-switch-1 button:focus-visible{outline:2px solid #500442;outline-offset:2px}
+@media (prefers-contrast:more){#lang-switch-1{background:#fff;border-color:#500442}}
+@media (prefers-reduced-transparency:reduce){#lang-switch-1{background:#fff}}
+@media (prefers-reduced-motion:reduce){#lang-switch-1 button{transition:none}}
